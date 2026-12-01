@@ -16,56 +16,132 @@ const CFG={
 
   /* Dialog Defita (tokoh utama) */
   defita:{
-    start:["Bengjirrr, kok tiba-tiba aku jadi karakter game? Ya sudahlah, eh ada kucing.","Wah... langit malam ini hangat sekali. Planet-planet kecil itu seperti berbisik memanggilku.","Mulai dari mawar di dekat sini, ya. Kata Pangeran Kecil, yang kita rawat itulah yang jadi istimewa."],
-    waterRose:["Maaf ya mawar, aku telat nyiram. Jangan ngambek, durimu kelihatan galak banget.","Pelan-pelan ya, mawar kecil... satu tetes untukmu, satu tetes untuk bintang-bintang."],
-    roseDone:["Mawarnya sekarang kelihatan sombong banget. Boleh sih, kamu memang cantik.","Mawarnya bersinar hangat. Terima kasih sudah tumbuh dengan sabar."],
-    q1Done:["Mawar sudah segar dan tiga anak kucing ikut denganku. Lihat! Jembatan bintang muncul!","Dua planet menunggu: rumah kecil merah di atas, dan taman mercusuar di bawah."],
-    q2Done:["Kue, kado, bintang, lilin... aku resmi jadi kurir paling profesional se-galaksi.","Kue, kado, bintang harapan, dan lilin cahaya... semuanya lengkap! Saatnya menemui Maruko di mercusuar."],
-    lightOff:["Mercusuarnya mati lampu. Kayaknya lupa bayar token listrik.","Mercusuar bintangnya padam. Mungkin Maruko tahu cara menyalakannya."],
-    lightOn:["Cahayanya sampai ke planet jauh di sana. Jembatan menuju Planet Pesta sudah terbuka!"],
-    lit:["Mercusuarnya menyala! Jembatan cahaya terbentang ke kanan... menuju Planet Pesta."],
-    party:["Ada apa ini? Semua orang ada di sini...","Tunggu, ini bukan mimpi, kan? Kenapa topi pesta Snoopy lebih keren dari topiku?!"]
+    start:[
+      "Bengjirrr, kok tiba-tiba aku jadi karakter game? Ya sudahlah, eh—ada kucing!",
+      "Wah... langit malam ini hangat sekali. Planet-planet kecil itu seperti pelan-pelan memanggil namaku.",
+      "Mulai dari mawar di dekat sini dulu, ya. Hal yang kita rawat dengan tulus itulah yang jadi paling istimewa."
+    ],
+    waterRose:[
+      "Maaf ya mawar, aku telat nyiram. Jangan ngambek dulu, durimu kelihatan galak banget.",
+      "Pelan-pelan ya, mawar kecil... satu tetes untukmu, satu tetes untuk bintang-bintang yang mengintip dari atas."
+    ],
+    roseDone:[
+      "Mawarnya sekarang kelihatan sombong banget. Boleh sih, kamu memang cantik.",
+      "Mawarnya bersinar hangat. Terima kasih sudah tumbuh dengan sabar di planet sekecil ini."
+    ],
+    q1Done:[
+      "Mawar sudah segar dan tiga anak kucing ikut denganku. Lihat! Jembatan bintangnya langsung muncul!",
+      "Dua planet lagi menunggu: rumah kecil merah di atas, dan taman mercusuar di bawah. Josjis."
+    ],
+    q2Done:[
+      "Kue, kado, bintang, lilin... aku resmi jadi kurir paling profesional se-galaksi.",
+      "Semuanya sudah lengkap! Saatnya menemui Maruko di mercusuar sebelum keburu dingin."
+    ],
+    lightOff:[
+      "Mercusuarnya mati lampu. Kayaknya lupa bayar token listrik, deh.",
+      "Mercusuar bintangnya padam. Mungkin Maruko tahu cara menyalakannya lagi."
+    ],
+    lightOn:[
+      "Cahayanya tembus sampai ke planet jauh di sana. Jembatan menuju Planet Pesta sudah terbuka!"
+    ],
+    lit:[
+      "Mercusuarnya menyala terang! Jembatan cahaya terbentang ke kanan... menuju Planet Pesta."
+    ],
+    party:[
+      "Eh, ada apa ini? Semua orang mendadak ada di sini...",
+      "Tunggu, ini bukan mimpi, kan? Gokil."
+    ]
   },
 
   /* Dialog Snoopy (planet atas) */
   snoopy:{
-    pop:["Snoopy|ZZZ... zzz... (Rumah merah itu bergetar, lalu DUAR!) Woof?! DUARRRR!","Defita|AAAH! Snoopy?! Kukira rumahnya kosong, ternyata kamu ngumpet dari tadi!","Snoopy|Woof! (Artinya: Aku sudah nunggu dua jam. Mana kuenya?)","Woodstock|Cit cit! (Dia terbang berputar-putar sambil ketawa.)"],intro:["Snoopy|Woof! (Dia menguap di atas rumah merahnya, pura-pura sedang menulis novel.)","Defita|Halo, Snoopy! Kamu sedang apa di atas atap?","Snoopy|Woof woof. (Artinya: Breshek! Belum jam 5. Jangan ganggu kecuali bawa makanan.)","Woodstock|Cit cit cit! (Dia menunjuk sebuah kue yang bersembunyi di dekat pohon.)","Snoopy|Woof! (Snoopy memberikan Lilin Cahaya dengan gaya pilot hebat.)"],
-    again:["Snoopy|Woof! (Dia pura-pura mengetik: 'Pada malam yang gelap gulita...' lalu ketiduran lagi.)","Snoopy|Woof... (Dia kembali tidur sambil memeluk mangkuk makannya.)","Woodstock|Cit! (Selamat mencari ya!)"]
+    pop:[
+      "Snoopy|ZZZ... zzz... (Rumah merah itu bergetar, lalu DUAR!) Woof?!",
+      "Defita|AAAH! Snoopy?! Kukira rumahnya kosong, ternyata kamu ngumpet dari tadi!",
+      "Snoopy|Woof! (Artinya: Aku sudah nunggu dua jam. Mana kuenya? Jangan cuma datang bawa angin.)",
+      "Woodstock|Cit cit! (Dia terbang berputar-putar sambil ketawa puas.)"
+    ],
+    intro:[
+      "Snoopy|Woof! (Dia menguap lebar di atas rumah merahnya, pura-pura sedang menulis mahakarya novel.)",
+      "Defita|Halo, Snoopy! Lagi nulis apa di atas atap?",
+      "Snoopy|Woof woof. (Artinya: Breshek! Belum jam 5. Jangan ganggu kecuali bawa camilan.)",
+      "Woodstock|Cit cit cit! (Dia menunjuk ke arah sesuatu yang mengintip di dekat pohon.)",
+      "Snoopy|Woof! (Snoopy menyerahkan Lilin Cahaya dengan gaya pilot tempur paling keren sejagat.)"
+    ],
+    again:[
+      "Snoopy|Woof! (Dia pura-pura mengetik: 'Pada malam yang gelap gulita...' lalu ketiduran lagi di tengah kalimat.)",
+      "Snoopy|Woof... (Dia kembali tidur sambil memeluk mangkuk makannya erat-erat.)",
+      "Woodstock|Cit! (Semangat nyarinya ya, Defita!)"
+    ]
   },
 
   /* Dialog Maruko (planet bawah) + pesan kuis */
   maruko:{
-    pop:["Maruko|WAAAAA~! (Maruko jatuh dari langit sambil memeluk semangka.) Sampai! Pendaratan sempurna!","Defita|Maruko?! Kamu jatuh dari mana tadi?!","Maruko|Dari atas! Tadi aku mau tidur siang di awan, ternyata awannya bocor. Hehe~"],intro:["Maruko|Wah, tamu dari planet mawar! Aku Maruko, penjaga taman dan mercusuar ini.","Maruko|Katanya ada yang ulang tahun? Aku sudah menyembunyikan kado dan bintang harapan di taman ini. Cari yang berkilau ya!"],
-    hint:["Maruko|Kalau belum lengkap, mercusuarnya ngambek. Serius, dia sensitif!","Maruko|Kumpulkan dulu keempat benda ulang tahun: kue, kado, bintang harapan, dan lilin. Planet diatas punya satu, sisanya ada di sekitar sini. Semangat!"],
-    quizStart:["Maruko|Hebat, semuanya sudah terkumpul! Sekarang tiga teka-teki kecil untuk menyalakan mercusuar bintang."],
-    right:["Maruko|Benar! Kamu pintar sekali, lebih pintar dari nilai matematikaku!"],
-    wrong:"Hmm... jawaban yang berani! Tapi salah. Coba lagi, jangan menyerah sebelum snack habis.",
-    lit:["Maruko|Lihat! Mercusuarnya menyala dan membangunkan jembatan ke Planet Pesta. Pergilah, mereka semua menunggumu!"],
-    again:["Maruko|Pssst, aku nggak bilang apa-apa soal pesta, ya. Ayo cepat pergi, jangan lihatin aku!","Maruko|Cepat ke Planet Pesta! Aku menyusul nanti, janji!"]
+    pop:[
+      "Maruko|WAAAAA~! (Maruko jatuh dari langit sambil memeluk semangka.) Sampai! Pendaratan sempurna!",
+      "Defita|Maruko?! Kamu jatuh dari mana tadi?!",
+      "Maruko|Dari atas! Tadi niatnya mau tidur siang di awan, eh awannya bocor. Hehe~"
+    ],
+    intro:[
+      "Maruko|Wah, ada tamu dari planet mawar! Aku Maruko, penjaga taman dan mercusuar super penting di sini.",
+      "Maruko|Katanya ada yang ulang tahun? Aku sudah sembunyiin kado sama bintang harapan di taman ini. Cari yang berkilau ya!"
+    ],
+    hint:[
+      "Maruko|Kalau barangnya belum lengkap, mercusuarnya ngambek. Serius, dia gampang baper!",
+      "Maruko|Kumpulkan dulu keempat benda ulang tahun: kue, kado, bintang harapan, dan lilin. Planet di atas punya satu, sisanya ada di sekitar sini. Semangat!"
+    ],
+    quizStart:[
+      "Maruko|Keren, semuanya sudah terkumpul! Sekarang tiga teka-teki singkat dulu biar mercusuar bintangnya mau nyala."
+    ],
+    right:[
+      "Maruko|Benar! Kamu pintar juga, ya—lebih pintar dari nilai ulangan matematikaku!"
+    ],
+    wrong:"Hmm... jawaban yang penuh keberanian! Tapi masih salah. Coba lagi, jangan nyerah sebelum snack habis.",
+    lit:[
+      "Maruko|Lihat tuh! Mercusuarnya nyala dan membangunkan jembatan ke Planet Pesta. Sana pergi, mereka semua sudah nungguin kamu!"
+    ],
+    again:[
+      "Maruko|Pssst, aku nggak bocorin apa-apa soal pesta, ya. Ayo cepetan nyebrang, jangan ngelihatin aku mulu!",
+      "Maruko|Langsung ke Planet Pesta aja! Aku nyusul di belakang, janji deh!"
+    ]
   },
 
   /* Dialog kucing: Haruna, Kebin, Chimank */
   cats:{
-    haruna:["Haruna|Jidat kamu lebar juga ya, seperti landasan udara","Haruna|Mau apa kamu? Aku lagi sibuk menatap kosong. Ini pekerjaan penting.","Haruna|Hssss! Jangan sentuh bulu mewahku. ...Baiklah, satu elusan saja. Jangan bilang siapa-siapa.","Haruna|Mrawrr... Apa kamu liat-liat. Cakar nih"],
-    kebin:["Kebin|Aku bukan kotor, ini gaya punk pro-max! Kucing mahal kalah sama aku.","Kebin|Meong! Aku habis berguling di debu bintang! Kotor tapi bahagia!","Kebin|Ayo kejar aku! ...Eh jangan, aku capek. Eh, ayo!","Kebin|Eh buset bocah masih disokin bae"],
-    chimank:["Chimank|(Dia sembunyi di belakang mawar... tapi ekornya kelihatan semua.)","Chimank|Mrrp... (Dia malu-malu, tapi diam-diam menyodorkan kepala minta diusap.)","Chimank|Jangan culik aku ya tuan putri."]
+    haruna:[
+      "Haruna|Jidat kamu lebar juga ya, lumayan buat landasan pesawat.",
+      "Haruna|Mau apa sih? Aku lagi sibuk menatap kosong. Ini tugas negara, tahu.",
+      "Haruna|Hssss! Jangan sembarangan nyentuh bulu mewahku. ...Ya sudah, satu elusan saja. Jangan bilang siapa-siapa.",
+      "Haruna|Mrawrr... Ngapain lihat-lihat? Mau kena cakar?"
+    ],
+    kebin:[
+      "Kebin|Aku bukan kotor, ini gaya punk pro-max! Kucing mahal mana paham.",
+      "Kebin|Meong! Habis berguling di debu bintang nih. Kotor dikit, bahagia banyak!",
+      "Kebin|Ayo kejar aku! ...Eh nggak jadi deh, capek. Eh, ayo aja!",
+      "Kebin|Eh buset, bocah masih disokin bae."
+    ],
+    chimank:[
+      "Chimank|(Dia sembunyi di balik mawar... tapi ekornya kelihatan jelas dari tadi.)",
+      "Chimank|Mrrp... (Dia pura-pura jaim, padahal diam-diam nyodorin kepala minta diusap.)",
+      "Chimank|Jangan culik aku ya, tuan putri."
+    ]
   },
 
   /* Teka-teki (a = nomor jawaban benar, mulai dari 0). Boleh tambah/kurangi. */
   quiz:[
-    {q:"Kata si Chimank, kadang yang paling penting tidak terlihat oleh mata. Dengan apa kita bisa melihatnya?",o:["Teleskop","Hati","Kacamata"],a:1},
-    {q:"Apa yang membuat mawar kamu begitu istimewa?",o:["Duri tajamnya","Warnanya paling merah","Waktu yang ia habiskan untuk merawatnya"],a:2},
-    {q:"Siapa kucing jabrig, jelek, mukanya kayak kartun, yang galak di luar tapi diam-diam penyayang?",o:["Kebin","Haruna","Chimank"],a:1}
+    {q:"Kata Chimank, hal yang paling penting kadang nggak kelihatan sama mata. Dengan apa kita bisa merasakannya?",o:["Teleskop","Hati","Kacamata"],a:1},
+    {q:"Apa yang bikin mawar kamu jadi begitu istimewa di planet kecil itu?",o:["Durinya yang tajam","Warnanya yang paling merah","Waktu dan perhatian yang kamu kasih buat merawatnya"],a:2},
+    {q:"Siapa kucing yang jabrig, jelek, bau, mukanya kayak kartun mana pemarah lagi, padahal diam-diam paling penyayang?",o:["Kebin","Haruna","Chimank"],a:1}
   ],
 
   /* Surat ulang tahun (layar akhir) */
   letter:{
     to:"Untuk Defita,",
     paras:[
-      "Pada suatu malam, di sebuah planet yang sangat kecil, hiduplah seseorang yang membuat dunia di sekitarnya terasa lebih hangat. Namanya Defita.",
-      "Orang dewasa suka angka, tapi bintang-bintang suka orang sepertimu: yang menebarkan kasih sayang kesekitarnya, tertawa lepas, dan membuat hal biasa jadi menyenangkan.",
-      "Kata si Kebin Gembel, kita bertanggung jawab atas apa yang telah kita jinakkan. Semoga kamu selalu dijaga oleh orang-orang yang kamu sayangi, seperti kamu menjaga mereka.",
-      "All of these stars are shining just for you. Selamat ulang tahun, Defita. Semoga tahun barumu penuh tawa, kasih sayang, dan hal-hal baik yang tak terlihat oleh mata tapi terasa oleh hati."
+      "Pada suatu malam, di sebuah planet yang sangat kecil, ada seseorang yang bikin dunia di sekitarnya terasa jauh lebih hangat. Namanya Defita.",
+      "Orang dewasa sering sibuk menghitung angka, tapi bintang-bintang lebih suka orang sepertimu: yang menebarkan kasih sayang di sekelilingnya, tertawa lepas, dan bikin hal sederhana jadi terasa istimewa.",
+      "Kata Kebin yang sok punk itu, kita selamanya bertanggung jawab atas apa yang sudah kita sayangi dan jaga. Semoga kamu selalu dijaga oleh orang-orang yang sayang sama kamu, persis seperti caramu menjaga mereka.",
+      "All of these stars are shining just for you. Selamat ulang tahun, Defita. Semoga tahun barumu penuh tawa, hangatnya kasih sayang, dan hal-hal baik yang nggak selalu kelihatan oleh mata—tapi selalu terasa di hati."
     ],
     sign:"— dari seseorang yang sayang padamu, peace love and gawl"
   }
